@@ -1,0 +1,17 @@
+{
+  "default": {
+    "remote_dir": "/home/sjq/top_host"
+  },
+  "hosts": {
+    "gpu1": {
+      "overlays": [
+        "gpu1"
+      ]
+    },
+    "gpu2": {
+      "overlays": [
+        "gpu2"
+      ]
+    }
+  }
+}

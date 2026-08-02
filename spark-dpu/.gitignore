@@ -1,0 +1,5 @@
+target
+bin
+.vscode
+.DS_Store
+scripts/bash_output.txt

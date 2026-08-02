@@ -1,0 +1,8 @@
+build/
+result/
+results/
+*.log
+.codex
+.claude
+.agent
+__pycache__

@@ -1,0 +1,3 @@
+node 0 eid 0 host 127.0.0.1 host_port 17474 dpu 127.0.0.1 dpu_port 7474 comch 03:00.0 rep 17:00.0 dma 03:00.0 local
+mappers 0-3 node 0
+reducers 0-3 node 0

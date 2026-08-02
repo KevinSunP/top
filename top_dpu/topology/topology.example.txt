@@ -1,0 +1,11 @@
+# Two-node example topology for TOP DPU.
+
+node 0 eid 0 host 192.168.10.1 host_port 17474 dpu 10.10.0.1 dpu_port 7474 comch 03:00.0 rep 03:00.1 dma 03:00.0 local
+node 1 eid 1 host 192.168.10.2 host_port 17474 dpu 10.10.0.2 dpu_port 7474 comch 03:00.0 rep 03:00.1 dma 03:00.0
+
+# Mapper and reducer placement may use comma-separated expressions.
+mappers 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 node 0
+mappers 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31 node 1
+
+reducers 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 node 0
+reducers 16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31 node 1

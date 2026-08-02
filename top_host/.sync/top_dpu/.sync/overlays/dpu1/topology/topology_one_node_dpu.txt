@@ -1,0 +1,9 @@
+# Edit the first line before running on gpu1/dpu1.
+# host: host-side IPv4 reachable by gpu1.
+# dpu: DPU RDMA/OOB IPv4 reachable by dpu1.
+# comch/dma: current code assumes the same PF BDF string works for both the
+# host-side DOCA client and the DPU-side DOCA server/DMA device.
+# rep: DPU-side net representor BDF used by the Comch server.
+node 0 eid 0 host 192.168.200.1 host_port 17474 dpu 192.168.200.3 dpu_port 7474 rnet_dev mlx5_2 rnet_port 1 gid_index 1 comch 03:00.0 rep 17:00.0 dma 03:00.0 local
+mappers 0-15 node 0
+reducers 0-15 node 0

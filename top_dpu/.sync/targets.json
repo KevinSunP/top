@@ -1,0 +1,17 @@
+{
+  "default": {
+    "remote_dir": "/home/ubuntu/top_dpu"
+  },
+  "hosts": {
+    "dpu1": {
+      "overlays": [
+          "dpu1"
+      ]
+    },
+    "dpu2": {
+      "overlays": [
+          "dpu2"
+      ]
+    }
+  }
+}

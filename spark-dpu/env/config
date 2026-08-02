@@ -1,0 +1,9 @@
+Host pkuDPUHost1
+    HostName 162.105.218.62
+    User sjq
+    Port 6000
+
+Host pkuDPUHost2
+    HostName 162.105.218.62
+    User sjq
+    Port 6001
